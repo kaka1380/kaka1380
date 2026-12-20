@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="KAKA1380 profile signal banner" width="100%" />
+  <img src="./assets/hero.svg?v=4b5be2b" alt="KAKA1380 profile signal banner" width="100%" />
 
   <p>
     <strong>A small public lab for ideas with atmosphere.</strong><br />
@@ -48,3 +48,4 @@ A good project has a clear center of gravity. The code should be understandable,
 <div align="center">
   <sub>Signal 01 is live. More experiments are on the way.</sub>
 </div>
+
