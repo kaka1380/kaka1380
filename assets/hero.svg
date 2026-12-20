@@ -1,0 +1,41 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KAKA1380 profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A0D18"/>
+      <stop offset="0.52" stop-color="#111A2E"/>
+      <stop offset="1" stop-color="#2A1748"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1312 92) rotate(132) scale(390 430)">
+      <stop stop-color="#A7F3D0" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#60A5FA" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="84" y1="400" x2="1514" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7F3D0" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="0.82" stop-color="#93C5FD" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="1320" cy="120" r="260" fill="url(#orb)" filter="url(#blur)"/>
+  <circle cx="1320" cy="120" r="188" stroke="#C4B5FD" stroke-opacity="0.24"/>
+  <circle cx="1320" cy="120" r="132" stroke="#A7F3D0" stroke-opacity="0.3"/>
+  <path d="M86 400H1514" stroke="url(#line)"/>
+  <path d="M86 420H680" stroke="#93C5FD" stroke-opacity="0.2"/>
+  <path d="M920 420H1514" stroke="#A7F3D0" stroke-opacity="0.2"/>
+  <g fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="92" y="192" font-size="26" letter-spacing="7" fill="#A7F3D0">KAKA1380 / PROFILE LAB</text>
+    <text x="86" y="286" font-size="92" font-weight="700" letter-spacing="-3">MAKE IT FEEL ALIVE.</text>
+    <text x="92" y="348" font-size="28" fill="#CBD5E1">quiet systems · visual experiments · useful details</text>
+    <text x="92" y="466" font-size="18" letter-spacing="4" fill="#94A3B8">BUILDING IN PUBLIC, ONE STRANGE IDEA AT A TIME</text>
+  </g>
+  <g fill="#A7F3D0">
+    <circle cx="1450" cy="400" r="5"/>
+    <circle cx="1474" cy="400" r="5" opacity="0.55"/>
+    <circle cx="1498" cy="400" r="5" opacity="0.25"/>
+  </g>
+</svg>
