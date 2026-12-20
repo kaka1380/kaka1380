@@ -1,52 +1,10 @@
-<div align="center">
-  <img src="./assets/hero-v2.svg" alt="KAKA1380 profile signal banner" width="100%" />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-header-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-header-light.svg" /><img alt="RMvdesi — Architectural Monograph Header" src="./assets/probe-header-light.svg" width="840" height="132" /></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-photo-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-photo-light.png" /><img alt="RMvdesi — Silver-Gelatin Editorial Window (24-Frame Loop)" src="./assets/probe-photo-light.png" width="840" height="380" /></picture><br><a href="https://github.com/RMvdesi/obsidian-prism"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-index-1-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-index-1-light.svg" /><img alt="Obsidian Prism" src="./assets/probe-index-1-light.svg" width="24.5%" /></picture></a><a href="https://github.com/RMvdesi/prism-periodic-console"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-index-2-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-index-2-light.svg" /><img alt="PRISM-118" src="./assets/probe-index-2-light.svg" width="24.5%" /></picture></a><a href="https://github.com/RMvdesi/prism-borealis-console"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-index-3-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-index-3-light.svg" /><img alt="Borealis" src="./assets/probe-index-3-light.svg" width="24.5%" /></picture></a><a href="https://github.com/RMvdesi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-index-4-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-index-4-light.svg" /><img alt="@RMvdesi" src="./assets/probe-index-4-light.svg" width="24.5%" /></picture></a>
+</p>
 
-  <p>
-    <strong>A small public lab for ideas with atmosphere.</strong><br />
-    Visual systems, interactive tools, and experiments that deserve a second look.
-  </p>
-
-  <p>
-    <a href="https://github.com/kaka1380?tab=repositories">Explore projects</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/kaka1380?tab=stars">See the stars</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/kaka1380">Follow the signal</a>
-  </p>
-</div>
-
----
-
-### The idea
-
-A good project has a clear center of gravity. The code should be understandable, the interface should have a point of view, and the small details should earn their place.
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>01 · Visual systems</strong><br /><br />
-      Interfaces, motion, shaders, and the structure behind a polished screen.
-    </td>
-    <td width="33%" valign="top">
-      <strong>02 · Interactive tools</strong><br /><br />
-      Focused software that turns a rough idea into something people can touch.
-    </td>
-    <td width="33%" valign="top">
-      <strong>03 · Open experiments</strong><br /><br />
-      Prototypes and notes that become more useful when they are shared.
-    </td>
-  </tr>
-</table>
-
-### Working principles
-
-- Make the first screen say something before the documentation does.
-- Keep the code understandable enough to revisit after a long break.
-- Give small details a reason to exist.
-- Publish the useful version, then keep refining it.
-
-<div align="center">
-  <sub>Signal 01 is live. More experiments are on the way.</sub>
-</div>
-
-
+<details>
+<summary><sub>LAB PROBE · TRACK B — BLENDER 5.3 RTX 4060 OPTIX APNG</sub></summary>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/probe-blender-dark.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/probe-blender-light.png" /><img alt="Brutalist Architectural Monolith — Blender 5.3 Cycles OptiX 24-Frame APNG" src="./assets/probe-blender-light.png" width="840" height="380" /></picture>
+</p>
+</details>
