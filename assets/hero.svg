@@ -1,41 +1,50 @@
-<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KAKA1380 profile banner">
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KAKA1380 profile signal banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0A0D18"/>
-      <stop offset="0.52" stop-color="#111A2E"/>
-      <stop offset="1" stop-color="#2A1748"/>
+      <stop stop-color="#070A12"/>
+      <stop offset="0.55" stop-color="#0D1626"/>
+      <stop offset="1" stop-color="#211535"/>
     </linearGradient>
-    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1312 92) rotate(132) scale(390 430)">
-      <stop stop-color="#A7F3D0" stop-opacity="0.9"/>
-      <stop offset="0.4" stop-color="#60A5FA" stop-opacity="0.34"/>
+    <linearGradient id="glow" x1="1050" y1="48" x2="1480" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A7F3D0" stop-opacity="0.78"/>
+      <stop offset="0.45" stop-color="#60A5FA" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="line" x1="84" y1="400" x2="1514" y2="400" gradientUnits="userSpaceOnUse">
+    </linearGradient>
+    <linearGradient id="rule" x1="74" y1="424" x2="1524" y2="424" gradientUnits="userSpaceOnUse">
       <stop stop-color="#A7F3D0" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#A7F3D0" stop-opacity="0.72"/>
-      <stop offset="0.82" stop-color="#93C5FD" stop-opacity="0.72"/>
+      <stop offset="0.2" stop-color="#A7F3D0" stop-opacity="0.7"/>
+      <stop offset="0.78" stop-color="#93C5FD" stop-opacity="0.64"/>
       <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
     </linearGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#D9E7FF" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="28"/>
     </filter>
   </defs>
   <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
-  <circle cx="1320" cy="120" r="260" fill="url(#orb)" filter="url(#blur)"/>
-  <circle cx="1320" cy="120" r="188" stroke="#C4B5FD" stroke-opacity="0.24"/>
-  <circle cx="1320" cy="120" r="132" stroke="#A7F3D0" stroke-opacity="0.3"/>
-  <path d="M86 400H1514" stroke="url(#line)"/>
-  <path d="M86 420H680" stroke="#93C5FD" stroke-opacity="0.2"/>
-  <path d="M920 420H1514" stroke="#A7F3D0" stroke-opacity="0.2"/>
-  <g fill="#E2E8F0" font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="92" y="192" font-size="26" letter-spacing="7" fill="#A7F3D0">KAKA1380 / PROFILE LAB</text>
-    <text x="86" y="286" font-size="92" font-weight="700" letter-spacing="-3">MAKE IT FEEL ALIVE.</text>
-    <text x="92" y="348" font-size="28" fill="#CBD5E1">quiet systems · visual experiments · useful details</text>
-    <text x="92" y="466" font-size="18" letter-spacing="4" fill="#94A3B8">BUILDING IN PUBLIC, ONE STRANGE IDEA AT A TIME</text>
+  <rect x="28" y="28" width="1544" height="464" rx="18" fill="url(#grid)"/>
+  <ellipse cx="1336" cy="124" rx="238" ry="220" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="1336" cy="124" r="180" stroke="#C4B5FD" stroke-opacity="0.2"/>
+  <circle cx="1336" cy="124" r="126" stroke="#A7F3D0" stroke-opacity="0.28"/>
+  <circle cx="1336" cy="124" r="74" fill="#A7F3D0" fill-opacity="0.08" stroke="#A7F3D0" stroke-opacity="0.48"/>
+  <path d="M74 424H1524" stroke="url(#rule)"/>
+  <path d="M74 448H590M1036 448H1524" stroke="#93C5FD" stroke-opacity="0.18"/>
+  <g font-family="Bahnschrift,Segoe UI,Arial,sans-serif">
+    <text x="86" y="96" fill="#A7F3D0" font-size="23" letter-spacing="6">KAKA1380 // PROFILE SIGNAL</text>
+    <text x="86" y="318" fill="#E2E8F0" font-size="174" font-weight="700" letter-spacing="-13">13</text>
+    <text x="356" y="318" fill="#E2E8F0" fill-opacity="0.2" font-size="174" font-weight="700" letter-spacing="-13">80</text>
+    <path d="M86 346H742" stroke="#A7F3D0" stroke-opacity="0.7"/>
+    <text x="86" y="386" fill="#CBD5E1" font-size="27" letter-spacing="3">VISUAL SYSTEMS · SMALL TOOLS · OPEN EXPERIMENTS</text>
+    <text x="1068" y="302" fill="#A7F3D0" font-size="20" letter-spacing="4">BUILDING / IN PUBLIC</text>
+    <text x="1068" y="344" fill="#F8FAFC" font-size="44" font-weight="700">MAKE IT</text>
+    <text x="1068" y="390" fill="#F8FAFC" font-size="44" font-weight="700">FEEL ALIVE.</text>
+    <text x="1068" y="458" fill="#94A3B8" font-size="17" letter-spacing="3">SIGNAL 01 · KEEP REFINING</text>
   </g>
   <g fill="#A7F3D0">
-    <circle cx="1450" cy="400" r="5"/>
-    <circle cx="1474" cy="400" r="5" opacity="0.55"/>
-    <circle cx="1498" cy="400" r="5" opacity="0.25"/>
+    <circle cx="1490" cy="424" r="5"/>
+    <circle cx="1512" cy="424" r="5" opacity="0.48"/>
+    <circle cx="1534" cy="424" r="5" opacity="0.22"/>
   </g>
 </svg>

@@ -1,52 +1,44 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="KAKA1380 profile banner" width="100%" />
+  <img src="./assets/hero.svg" alt="KAKA1380 profile signal banner" width="100%" />
 
   <p>
-    <strong>Building small systems with a strong sense of atmosphere.</strong><br />
-    Interactive ideas, visual experiments, and the details that make a project feel finished.
+    <strong>A small public lab for ideas with atmosphere.</strong><br />
+    Visual systems, interactive tools, and experiments that deserve a second look.
   </p>
 
   <p>
-    <a href="https://github.com/kaka1380?tab=repositories">Projects</a>
+    <a href="https://github.com/kaka1380?tab=repositories">Explore projects</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/kaka1380?tab=stars">Stars</a>
+    <a href="https://github.com/kaka1380?tab=stars">See the stars</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/kaka1380">GitHub</a>
+    <a href="https://github.com/kaka1380">Follow the signal</a>
   </p>
 </div>
 
 ---
 
-### What this space is for
+### The idea
 
-A public lab for ideas that sit between engineering and visual craft: small tools, interactive scenes, and experiments that are useful enough to keep and unusual enough to remember.
+A good project has a clear center of gravity. The code should be understandable, the interface should have a point of view, and the small details should earn their place.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <strong>01 · Visual systems</strong><br /><br />
-      Interfaces, motion, shaders, and the quiet structure behind a polished screen.
+      Interfaces, motion, shaders, and the structure behind a polished screen.
     </td>
     <td width="33%" valign="top">
       <strong>02 · Interactive tools</strong><br /><br />
-      Focused software that turns a rough idea into something people can touch and use.
+      Focused software that turns a rough idea into something people can touch.
     </td>
     <td width="33%" valign="top">
       <strong>03 · Open experiments</strong><br /><br />
-      Prototypes, notes, and strange little tests that are better shared than hidden.
+      Prototypes and notes that become more useful when they are shared.
     </td>
   </tr>
 </table>
 
-### Current signal
-
-```text
-curiosity     ████████████████████  always on
-craft         ██████████████████░░  getting sharper
-shipping      ███████████████░░░░░  in progress
-```
-
-### A few rules I like
+### Working principles
 
 - Make the first screen say something before the documentation does.
 - Keep the code understandable enough to revisit after a long break.
@@ -54,5 +46,5 @@ shipping      ███████████████░░░░░  in p
 - Publish the useful version, then keep refining it.
 
 <div align="center">
-  <sub>More experiments are on the way.</sub>
+  <sub>Signal 01 is live. More experiments are on the way.</sub>
 </div>
