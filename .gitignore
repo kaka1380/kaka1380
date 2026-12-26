@@ -1,0 +1,7 @@
+/work/
+/qa/
+/cinema/
+/preview/
+__pycache__/
+*.pyc
+*.npz

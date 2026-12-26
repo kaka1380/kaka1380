@@ -1,0 +1,76 @@
+name: Sync marble skyline
+on:
+  schedule:
+    - cron: '5 16 * * *' # 00:05 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skyline-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      SKY_RUN: daily
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read 84 consecutive contribution days
+        id: calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 src/island/sync.py fetch work/daily/window.json
+          if cmp -s data/window.json work/daily/window.json && python3 src/island/sync.py validate; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Prepare Blender and two Python wheels
+        if: steps.calendar.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          python3 -m venv work/venv
+          work/venv/bin/python -m pip install --only-binary=:all: --no-cache-dir numpy==2.2.6 pillow==12.3.0
+          curl -fsSL --retry 3 -o work/blender.tar.xz https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+          echo '32949925325bb85ee4273ea4c05841aa7abad81c5549c1543409f6824bc182fe  work/blender.tar.xz' | sha256sum -c -
+          mkdir -p work/blender
+          tar -xJf work/blender.tar.xz -C work/blender --strip-components=1
+      - name: Render on CPU without local textures
+        if: steps.calendar.outputs.changed == 'true'
+        env:
+          SKY_SNAPSHOT: ${{ github.workspace }}/work/daily/window.json
+        run: |
+          set -euo pipefail
+          work/venv/bin/python src/island/carve.py
+          work/blender/blender -b --factory-startup -t 4 --python-exit-code 1 --python src/island/skyline.py -- 1440 20 --cpu --procedural
+          work/venv/bin/python src/island/compose.py 1440
+          python3 src/island/sync.py validate
+          cp work/daily/window.json data/window.json
+      - name: Stage the allowlisted outputs only
+        id: stage
+        run: |
+          set -euo pipefail
+          git add -- data/window.json assets/skyline-{dark,light}{,-static}.svg
+          if [[ -z "$(git status --porcelain -- data/window.json assets/skyline-{dark,light}{,-static}.svg)" ]]; then
+            echo "commit=false" >> "$GITHUB_OUTPUT"
+          else
+            python3 src/island/sync.py prepare "$GITHUB_REPOSITORY" "$GITHUB_REF_NAME" "$GITHUB_SHA" > work/daily/change.json
+            echo "commit=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Commit only against the checked-out branch tip
+        if: steps.stage.outputs.commit == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api graphql --input work/daily/change.json | jq -e '.data.createCommitOnBranch.commit.oid'
